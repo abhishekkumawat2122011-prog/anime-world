@@ -372,7 +372,8 @@
                 font-size: 2.5rem;
             }
         }
-    </style>
+    .hamburger{margin-left:auto}
+</style>
 </head>
 <body>
 
@@ -643,7 +644,7 @@
             } else {
                 options[idx].style.borderColor = 'var(--neon-pink)';
                 options[idx].style.color = 'var(--neon-pink)';
-                options[options[q.answer]].classList.add('selected');
+                options[q.answer].classList.add('selected');
             }
 
             if(currentQ < quizData.length - 1) {
